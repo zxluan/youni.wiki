@@ -1,14 +1,14 @@
 # Welcome to the youni wiki!
 ## App name：有你APP
 ## Team: 
-### Team members：郑晓銮、谭莹莹、肖鸿瑜、黄育强
-### Pictures：
-### Emails：
+    Team members：郑晓銮、谭莹莹、肖鸿瑜、黄育强
+    Pictures：
+    Emails：
     1、肖鸿瑜：541999410@qq.com
     2、黄育强：420704082@qq.com
     3、郑晓銮: 493754764@qq.com
     4、谭莹莹：735049010@qq.com
-### Roles：
+    Roles：
     1、Product Owner: 郑晓銮  
     2、ScrumMaster：黄育强
     3、Team：郑晓銮、谭莹莹、黄育强、肖鸿瑜
