@@ -17,9 +17,9 @@
     通过线上展示需求和线下交易的方式解决物品的捐赠问题。同时在网上进行小型的募捐，让小公益群体能够尽自己的一份力气。希望通过这个方式，能够资源的有效利用和个人资助途径的实现，实现人与人之间的直线互助。
 	
 ## Idea Proposal
-    http://pan.baidu.com/s/1jGpQ4BG 
+    [idea proposal](http://pan.baidu.com/s/1jGpQ4BG )
 ## Product Backlog
-    http://pan.baidu.com/s/1qW8BcXu
+    [Product Backlog](http://pan.baidu.com/s/1qW8BcXu)
 ## Architecture &Design
     ……
 ## Content
