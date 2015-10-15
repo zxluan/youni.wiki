@@ -3,23 +3,25 @@
 ## Team: 
 ### 1.  Team members：郑晓銮、谭莹莹、肖鸿瑜、黄育强
 ### 2.  Pictures：
-### 3.  Emails：肖鸿瑜：541999410@qq.com
+### 3.  Emails：
+                 肖鸿瑜：541999410@qq.com
 	         黄育强：420704082@qq.com
 	         郑晓銮: 493754764@qq.com
                  谭莹莹：735049010@qq.com
-### 4.  Roles：Product Owner: 郑晓銮  
-•	        ScrumMaster：黄育强
-•	        Team：郑晓銮、谭莹莹、黄育强、肖鸿瑜
+### 4.  Roles：
+                Product Owner: 郑晓銮  
+	        ScrumMaster：黄育强
+	        Team：郑晓銮、谭莹莹、黄育强、肖鸿瑜
 
 ## Short description of the app
-•  ### 通过线上展示需求和线下交易的方式解决物品的捐赠问题。同时在网上进行小型的募捐，让小公益群体能够尽自己的一份力气。希望通过这个方式，能够资源的有效利用和个人资助途径的实现，实现人与人之间的直线互助。
+### 通过线上展示需求和线下交易的方式解决物品的捐赠问题。同时在网上进行小型的募捐，让小公益群体能够尽自己的一份力气。希望通过这个方式，能够资源的有效利用和个人资助途径的实现，实现人与人之间的直线互助。
 	
 ## Idea Proposal
-     ### http://pan.baidu.com/s/1jGpQ4BG 
+### http://pan.baidu.com/s/1jGpQ4BG 
 ## Product Backlog
 ### http://pan.baidu.com/s/1qW8BcXu
 ## Architecture &Design
-  ### ……
+### ……
 ## Content
 ### ……
 ##Scrums
@@ -41,15 +43,15 @@
      2、优化APP的各个细节
      3、发布最终版APP
 ## Demo & Retrospectives
-  ### Show……
+### Show……
 ## Testing
 ### ……
 ## Process description
-  ### 通过微信和一周的会议上，说出自己做了什么，有什么问题，接下来干什么的流程，不断地对app的代码进行叠加，不断地完善自己的代码和APP的功能。
+### 通过微信和一周的会议上，说出自己做了什么，有什么问题，接下来干什么的流程，不断地对app的代码进行叠加，不断地完善自己的代码和APP的功能。
 ## Communications
-    ### 面对面交流和微信联系
+### 面对面交流和微信联系
 ## Calendar 
- ### 无
+### 无
 ## Tools
 ### 微信和Github
 
