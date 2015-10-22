@@ -25,19 +25,25 @@
 ## Content
     ……
 ##Scrums
+    Scrummeeting1:
+    http://pan.baidu.com/s/1mg6bShU
     Sprint 1:
      1、 完成Android环境的配置
      2、开发平台的搭建
      3、github的学习使用
      4、genymotion虚拟机的学习使用
      5、各个界面的初步开发，如：主界面（郑晓銮），发布界面（谭莹莹），搜索界面（黄育强），我的信息界面（肖鸿瑜）
-     6、实现界面中部分按钮的监听
+     6、实现界面中部分按钮的监听  
+    Scrummeeting2:
+    http://pan.baidu.com/s/1bn6usgv
     Spring 2
      1、完善初步开发的界面，如剩余按钮的监听，功能的增加
      2、美化开发出的界面
      3、合并各自做好的界面
      4、学习数据库的链接并尝试
-     5、学习网络连接并尝试
+     5、学习网络连接并尝试  
+    Scrummeeting3:
+     http://pan.baidu.com/s/1sjsu5EP
     Sprint 3
      1、完善APP的各个功能
      2、优化APP的各个细节
