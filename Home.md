@@ -2,7 +2,7 @@
 ## App name：有你APP
 ## Team: 
 Team members：郑晓銮、谭莹莹、肖鸿瑜、黄育强  
-Pictures：![Myteam](http://pan.baidu.com/s/1i3Lbfwx)  
+Pictures：![Myteam](https://wx2.qq.com/cgi-bin/mmwebwx-bin/webwxgetmsgimg?MsgID=8231300814680012750&skey=@crypt_3b8f9c3_d3067d199cf4a1e7e3495747a13f5fa4)  
 Emails：  
 1、肖鸿瑜：541999410@qq.com  
 2、黄育强：420704082@qq.com  
