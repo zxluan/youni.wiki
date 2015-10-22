@@ -2,7 +2,7 @@
 ## App name：有你APP
 ## Team: 
 Team members：郑晓銮、谭莹莹、肖鸿瑜、黄育强  
-Pictures：![Myteam](file:\\\Users\A1\Desktop\youni.jpg)  
+Pictures：![Myteam](http://ww4.sinaimg.cn/thumbnail/88c34061gw1ex9xpalttzj20zk0qodhq.jpg)  
 Emails：  
 1、肖鸿瑜：541999410@qq.com  
 2、黄育强：420704082@qq.com  
