@@ -51,7 +51,8 @@ Roles：
 3、发布最终版APP  
 ## Demo & Retrospectives
 Show……  
-## Testing……
+## Testing  
+……
 ## Process description
 通过微信和一周的会议上，说出自己做了什么，有什么问题，接下来干什么的流程,  
 不断地对app的代码进行叠加，不断地完善自己的代码和APP的功能。  
