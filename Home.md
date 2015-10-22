@@ -2,7 +2,7 @@
 ## App name：有你APP
 ## Team: 
     Team members：郑晓銮、谭莹莹、肖鸿瑜、黄育强
-    Pictures：
+    Pictures：![Myteam](http://pan.baidu.com/s/1i3Lbfwx)
     Emails：
     1、肖鸿瑜：541999410@qq.com
     2、黄育强：420704082@qq.com
@@ -28,7 +28,7 @@
     ……
 ##Scrums
     Scrummeeting1:
-    http://pan.baidu.com/s/1mg6bShU
+    [Scrummeeting1](http://pan.baidu.com/s/1mg6bShU)
     Sprint 1:
      1、 完成Android环境的配置
      2、开发平台的搭建
@@ -38,7 +38,7 @@
                               我的信息界面（肖鸿瑜）
      6、实现界面中部分按钮的监听  
     Scrummeeting2:
-    http://pan.baidu.com/s/1bn6usgv
+    [Scrummeeting2](http://pan.baidu.com/s/1bn6usgv)
     Spring 2
      1、完善初步开发的界面，如剩余按钮的监听，功能的增加
      2、美化开发出的界面
@@ -46,7 +46,7 @@
      4、学习数据库的链接并尝试
      5、学习网络连接并尝试  
     Scrummeeting3:
-     http://pan.baidu.com/s/1sjsu5EP
+     [Scrummeeting3](http://pan.baidu.com/s/1sjsu5EP)
     Sprint 3
      1、完善APP的各个功能
      2、优化APP的各个细节
