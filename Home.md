@@ -24,7 +24,7 @@ Roles：
 ## Product Backlog
 [Product Backlog](http://pan.baidu.com/s/1qW8BcXu)
 ## Architecture &Design
-……
+[架构](http://ww2.sinaimg.cn/bmiddle/88c34061gw1exhex9nss0j20s80l2jtj.jpg)
 ## Content
 ……
 ##Scrums
