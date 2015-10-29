@@ -45,6 +45,7 @@ Roles：
 4、学习数据库的链接并尝试  
 5、学习网络连接并尝试     
 [Scrummeeting3](http://pan.baidu.com/s/1sjsu5EP)  
+[Scrummeeting4](https://github.com/zxluan/youni/wiki/Scrummeting4)
 [Sprint3](http://pan.baidu.com/s/1mgvS5NM)  
 1、完善APP的各个功能  
 2、优化APP的各个细节  
