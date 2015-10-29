@@ -65,4 +65,4 @@ Show……
 ## Tools
 微信和Github  
 ##requirement validation
-[requirement validation](https://github.com/zxluan/youni.wiki.git)
+[requirement validation](https://github.com/zxluan/youni/wiki/requirement-validation)
