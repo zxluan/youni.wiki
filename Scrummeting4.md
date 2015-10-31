@@ -7,7 +7,8 @@ C、帮助成员完成各个文档的编写
 A、对APP的完成过程的全面总结
 3 What obstacles are impeding my progress?
 A、界面还是不够美观，想不出更好的想法
-B、代码方面，对数据库知识，联网等知识不够了解，所以未能真正实现捐赠功能
+B、代码方面，对数据库知识，联网等知识不够了解，所以未能真正实现捐赠功能  
+
 #谭莹莹  
 1 What did I accomplished since the last Scrum?
 a.做好了app启动界面
@@ -20,7 +21,8 @@ a.对这个app的制作过程进行全面总结
 3 What obstacles are impeding my progress?
 a.随着代码量的增加，app的闪退现象更频繁了
 b.摄像功能有时用不了
-c.技术上的不足，知识面也不够，对制作造成了很大的困难
+c.技术上的不足，知识面也不够，对制作造成了很大的困难  
+
 #肖鸿瑜  
 1 What did I accomplished since the last Scrum?
 a.剩余界面的美工，图标的PS。
@@ -32,7 +34,8 @@ b.继续优化增加APP的功能
 3 What obstacles are impeding my progress?
 a.PS抠图上无法将任务完美抠出。
 b.导入项目的时候，R文件遗失。
-c.Jar包出错。
+c.Jar包出错。  
+
 #郑晓銮  
 1、What did I accomplished since the last Scrum?	
 A 在上一周中，我们完成了整个APP的基本定稿，界面和功能的完善，对于空指针的消除判空。
